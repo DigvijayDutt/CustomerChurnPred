@@ -1,4 +1,3 @@
-Sure — here’s a **clean, copy-paste-ready README** version **without the Author, License, and Contributing** sections 👇
 
 ---
 
@@ -150,4 +149,3 @@ The target column **“Churn”** indicates whether the customer left the compan
 
 ---
 
-✅ **Copy and paste this directly into your GitHub repository’s `README.md`** file — it’s already formatted and ready to render perfectly on GitHub.
